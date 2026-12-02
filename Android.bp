@@ -1,0 +1,42 @@
+kernel_headers {
+    name: "qti_kernel_headers",
+    vendor_available: true,
+    recovery_available: true,
+}
+
+cc_library_headers {
+    name: "qti_display_kernel_headers",
+    vendor_available: true,
+    recovery_available: true,
+    export_include_dirs: ["kernel-headers"],
+}
+
+cc_library_headers {
+    name: "audio_kernel_headers",
+    vendor_available: true,
+    recovery_available: true,
+    export_include_dirs: [
+        "kernel-headers/audio",
+        "kernel-headers",
+    ],
+}
+
+cc_library_headers {
+    name: "qti_audio_kernel_uapi",
+    vendor_available: true,
+    recovery_available: true,
+    export_include_dirs: [
+        "kernel-headers/audio",
+        "kernel-headers",
+    ],
+}
+
+cc_library_headers {
+    name: "generated_kernel_headers",
+    vendor_available: true,
+    recovery_available: true,
+    export_include_dirs: [
+        "kernel-headers",
+        "kernel-headers/audio",
+    ],
+}
